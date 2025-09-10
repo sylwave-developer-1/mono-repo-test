@@ -1,0 +1,165 @@
+{
+    "appName": "TextStory",
+    "theme": {
+        "primary": {
+            "50": "#f0f9ff",
+            "100": "#e0f2fe",
+            "200": "#bae6fd",
+            "300": "#7dd3fc",
+            "400": "#38bdf8",
+            "500": "#0ea5e9",
+            "600": "#0284c7",
+            "700": "#0369a1",
+            "800": "#075985",
+            "900": "#0c4a6e"
+        },
+        "secondary": {
+            "50": "#fdf4ff",
+            "100": "#fae8ff",
+            "200": "#f5d0fe",
+            "300": "#f0abfc",
+            "400": "#e879f9",
+            "500": "#d946ef",
+            "600": "#c026d3",
+            "700": "#a21caf",
+            "800": "#86198f",
+            "900": "#701a75"
+        }
+    },
+    "landingPage": {
+        "hero": {
+            "badge": "AI-Powered Text to Video",
+            "title": {
+                "line1": "Transform Your Stories",
+                "line2": "Into Stunning Videos"
+            },
+            "description": "Convert your text stories into engaging videos with AI-powered narration, visualization, and effects. Perfect for YouTube Shorts, Instagram, LinkedIn, and more.",
+            "cta": {
+                "primary": "Start Creating Free",
+                "secondary": "Watch Demo"
+            }
+        },
+        "stats": {
+            "title": "Trusted by Content Creators Worldwide",
+            "items": [
+                {
+                    "number": "50K+",
+                    "label": "Videos Created"
+                },
+                {
+                    "number": "10K+",
+                    "label": "Active Creators"
+                },
+                {
+                    "number": "99%",
+                    "label": "Satisfaction Rate"
+                }
+            ]
+        },
+        "features": {
+            "title": "Everything You Need to Create Amazing Videos",
+            "subtitle": "AI-powered platform that transforms your text into professional videos",
+            "items": [
+                {
+                    "icon": "Video",
+                    "title": "AI Narration",
+                    "description": "Natural-sounding voice synthesis with multiple languages and accents"
+                },
+                {
+                    "icon": "Image",
+                    "title": "Smart Visualization",
+                    "description": "AI generates relevant visuals, animations, and effects for your story"
+                },
+                {
+                    "icon": "Share2",
+                    "title": "Multi-Platform Ready",
+                    "description": "Export in formats optimized for YouTube, Instagram, LinkedIn, and more"
+                }
+            ]
+        },
+        "testimonials": {
+            "title": "What Our Creators Say",
+            "subtitle": "Join thousands of successful content creators",
+            "items": [
+                {
+                    "name": "Emma Rodriguez",
+                    "role": "YouTube Creator with 500K+ subscribers",
+                    "content": "This platform revolutionized my content creation. I can now produce 10x more videos with the same effort. The AI narration is incredibly natural.",
+                    "rating": 5
+                },
+                {
+                    "name": "David Park",
+                    "role": "LinkedIn Influencer & Entrepreneur",
+                    "content": "Perfect for creating professional content for LinkedIn. The visualizations are always on point and the quality is outstanding.",
+                    "rating": 5
+                }
+            ]
+        }
+    },
+    "auth": {
+        "login": {
+            "title": "Welcome Back",
+            "subtitle": "Sign in to continue creating amazing videos",
+            "forgotPasswordText": "Forgot your password?",
+            "noAccountText": "Don't have an account?",
+            "signupLinkText": "Sign up"
+        },
+        "signup": {
+            "title": "Start Your Creative Journey",
+            "subtitle": "Join thousands of creators transforming text into videos",
+            "hasAccountText": "Already have an account?",
+            "loginLinkText": "Sign in"
+        },
+        "forgotPassword": {
+            "title": "Reset Your Password",
+            "subtitle": "Enter your email address and we'll send you a reset link",
+            "backToLoginText": "Back to login"
+        }
+    },
+    "navigation": {
+        "beforeLogin": [
+            {
+                "label": "Home",
+                "path": "/",
+                "type": "link"
+            },
+            {
+                "label": "Features",
+                "path": "/features",
+                "type": "link"
+            },
+            {
+                "label": "Pricing",
+                "path": "/pricing",
+                "type": "link"
+            },
+            {
+                "label": "About",
+                "path": "/about",
+                "type": "link"
+            }
+        ],
+        "afterLogin": [
+            {
+                "label": "Dashboard",
+                "path": "/dashboard",
+                "type": "link"
+            },
+            {
+                "label": "Create Video",
+                "path": "/create",
+                "type": "link"
+            },
+            {
+                "label": "My Videos",
+                "path": "/videos",
+                "type": "link"
+            },
+            {
+                "label": "Profile",
+                "path": "/profile",
+                "type": "link"
+            }
+        ]
+    }
+}

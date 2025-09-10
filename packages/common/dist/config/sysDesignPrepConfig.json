@@ -1,0 +1,165 @@
+{
+    "appName": "SysDesignPrep",
+    "theme": {
+        "primary": {
+            "50": "#ecfdf5",
+            "100": "#d1fae5",
+            "200": "#a7f3d0",
+            "300": "#6ee7b7",
+            "400": "#34d399",
+            "500": "#10b981",
+            "600": "#059669",
+            "700": "#047857",
+            "800": "#065f46",
+            "900": "#064e3b"
+        },
+        "secondary": {
+            "50": "#f0fdfa",
+            "100": "#ccfbf1",
+            "200": "#99f6e4",
+            "300": "#5eead4",
+            "400": "#2dd4bf",
+            "500": "#14b8a6",
+            "600": "#0d9488",
+            "700": "#0f766e",
+            "800": "#115e59",
+            "900": "#134e4a"
+        }
+    },
+    "landingPage": {
+        "hero": {
+            "badge": "#1 System Design Learning Platform",
+            "title": {
+                "line1": "Design Systems",
+                "line2": "Like a Pro"
+            },
+            "description": "Master both High-Level and Low-Level Design with our interactive platform. Practice real interview questions, compete globally, and land your dream job.",
+            "cta": {
+                "primary": "Start Practicing Free",
+                "secondary": "View Demo"
+            }
+        },
+        "stats": {
+            "title": "Trusted by Developers Worldwide",
+            "items": [
+                {
+                    "number": "10K+",
+                    "label": "Active Users"
+                },
+                {
+                    "number": "500+",
+                    "label": "System Design Problems"
+                },
+                {
+                    "number": "95%",
+                    "label": "Success Rate"
+                }
+            ]
+        },
+        "features": {
+            "title": "Everything You Need to Master System Design",
+            "subtitle": "Comprehensive learning platform designed for technical interviews",
+            "items": [
+                {
+                    "icon": "BookOpen",
+                    "title": "Comprehensive Problems",
+                    "description": "Practice with 500+ real interview questions covering HLD and LLD"
+                },
+                {
+                    "icon": "TrendingUp",
+                    "title": "Progress Tracking",
+                    "description": "Track your daily progress with our interactive calendar"
+                },
+                {
+                    "icon": "Users",
+                    "title": "Community Support",
+                    "description": "Join thousands of developers preparing for their dream jobs"
+                }
+            ]
+        },
+        "testimonials": {
+            "title": "What Our Users Say",
+            "subtitle": "Join thousands of successful developers",
+            "items": [
+                {
+                    "name": "Sarah Johnson",
+                    "role": "Senior Software Engineer at Google",
+                    "content": "This platform helped me land my dream job at Google. The problems are exactly what you see in real interviews.",
+                    "rating": 5
+                },
+                {
+                    "name": "Michael Chen",
+                    "role": "Staff Engineer at Meta",
+                    "content": "The best system design prep platform out there. Highly recommend for anyone serious about their career.",
+                    "rating": 5
+                }
+            ]
+        }
+    },
+    "auth": {
+        "login": {
+            "title": "Welcome Back",
+            "subtitle": "Sign in to your account to continue",
+            "forgotPasswordText": "Forgot your password?",
+            "noAccountText": "Don't have an account?",
+            "signupLinkText": "Sign up"
+        },
+        "signup": {
+            "title": "Create Your Account",
+            "subtitle": "Join thousands of developers preparing for their dream jobs",
+            "hasAccountText": "Already have an account?",
+            "loginLinkText": "Sign in"
+        },
+        "forgotPassword": {
+            "title": "Reset Your Password",
+            "subtitle": "Enter your email address and we'll send you a reset link",
+            "backToLoginText": "Back to login"
+        }
+    },
+    "navigation": {
+        "beforeLogin": [
+            {
+                "label": "Home",
+                "path": "/",
+                "type": "link"
+            },
+            {
+                "label": "Problems",
+                "path": "/problemSet",
+                "type": "link"
+            },
+            {
+                "label": "About",
+                "path": "/about",
+                "type": "link"
+            },
+            {
+                "label": "Contact",
+                "path": "/contact",
+                "type": "link"
+            }
+        ],
+        "afterLogin": [
+            {
+                "label": "Dashboard",
+                "path": "/dashboard",
+                "type": "link"
+            },
+            {
+                "label": "Problems",
+                "path": "/problemSet",
+                "type": "link"
+            },
+            {
+                "label": "Profile",
+                "path": "/profile",
+                "type": "link"
+            },
+            {
+                "label": "Settings",
+                "path": "/settings",
+                "type": "link"
+            }
+        ]
+    }
+}
